@@ -8,7 +8,7 @@ your current Claude Code chat is using, laid out like the app's own Context popu
 
 Author: huzlex
 
-Unofficial. Not affiliated with or endorsed by Anthropic.
+
 
 ## Requirements
 
