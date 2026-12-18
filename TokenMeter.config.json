@@ -1,0 +1,20 @@
+{
+  "Limit": 400000,
+  "Buffer": 33000,
+  "Fixed": [
+    { "Name": "MCP tools", "Tokens": 26500, "Color": "#E8632B" },
+    { "Name": "System tools", "Tokens": 21500, "Color": "#12A37F" },
+    { "Name": "System prompt", "Tokens": 11800, "Color": "#D9940F" },
+    { "Name": "Skills", "Tokens": 10000, "Color": "#9B9A95" },
+    { "Name": "MCP server instructions", "Tokens": 3800, "Color": "#9B9A95" }
+  ],
+  "Deferred": [
+    { "Name": "MCP tools (deferred)", "Tokens": 114000 },
+    { "Name": "System tools (deferred)", "Tokens": 17200 }
+  ],
+  "Counts": [
+    { "Name": "MCP tools", "Count": 42 },
+    { "Name": "Skills", "Count": 125 },
+    { "Name": "MCP tools (deferred)", "Count": 194 }
+  ]
+}
